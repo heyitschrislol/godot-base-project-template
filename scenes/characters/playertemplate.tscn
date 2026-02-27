@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dp63ytk0ny4j3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kmcmt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xhd4c"]
+
+[node name="PlayerTemplate" type="CharacterBody2D" unique_id=1747533540]
+
+[node name="animations" type="Node2D" parent="." unique_id=323676107]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="animations" unique_id=719272685]
+
+[node name="body" type="Node2D" parent="." unique_id=398272941]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="body" unique_id=1904733161]
+sprite_frames = SubResource("SpriteFrames_kmcmt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=751535959]
+shape = SubResource("RectangleShape2D_xhd4c")

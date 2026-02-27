@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bx8fmu533p70h"]
+
+[ext_resource type="Script" path="res://interaction/interaction-manager.gd" id="1_p7j5n"]
+[ext_resource type="FontFile" path="res://art/custom/Fonts/Sono-Bold.ttf" id="2_p7j5n"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_p7j5n"]
+line_spacing = 2.0
+font = ExtResource("2_p7j5n")
+font_size = 30
+outline_size = 16
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 3
+shadow_color = Color(0, 0, 0, 0.79607844)
+
+[node name="interaction_manager" type="Node2D" unique_id=1743740414]
+script = ExtResource("1_p7j5n")
+
+[node name="label" type="Label" parent="." unique_id=1476736563]
+z_index = 7
+texture_filter = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -70.0
+offset_top = -290.0
+offset_right = 70.0
+offset_bottom = -253.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "SPEAK"
+label_settings = SubResource("LabelSettings_p7j5n")
+horizontal_alignment = 1
